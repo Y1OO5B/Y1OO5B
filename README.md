@@ -1,5 +1,5 @@
 <div align="center">
-  <h2>AI와 데이터 서비스를 만들고 운영하는 엔지니어</h2>
+  <h2>AI모델과 데이터분석을 활용해 서비스를 만들고 운영하는 엔지니어</h2>
   <p>
   <a href="https://pie-havarti-ecc.notion.site/yoon-bin-cho-cv"><img src="https://img.shields.io/badge/Notion-Portfolio-black?logo=notion" alt="Notion"></a>
   <a href="mailto:ybch1oo5@gmail.com"><img src="https://img.shields.io/badge/Email-ybch1oo5@gmail.com-blue?logo=gmail" alt="Email"></a>
@@ -7,7 +7,6 @@
 </div>
 
 산업경영공학·도시공학(부) 전공을 기반으로 AI와 데이터 서비스를 만들고 운영하는 엔지니어입니다.
-인천대학교 산업경영공학과를 2027년 2월에 졸업할 예정이며, HYUNDAI AI Insight Campus 1기 AI 서비스 개발 과정을 수강하고 있습니다.
 
 ## 프로젝트
 
