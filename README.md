@@ -5,7 +5,7 @@
     <a href="mailto:ybch1oo5@gmail.com"><img src="https://img.shields.io/badge/Email-ybch1oo5@gmail.com-blue?logo=gmail" alt="Email"></a>
     <a href="https://www.linkedin.com/in/y1oo5b/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik00IDloMy41djExSDR6TTUuNzUgMy41YTIgMiAwIDEgMSAwIDQgMiAyIDAgMCAxIDAtNHpNOS41IDloMy40djEuNmMuNS0uOSAxLjctMS45IDMuNi0xLjkgMy42IDAgNC4zIDIuNCA0LjMgNS40VjIwaC0zLjV2LTUuMmMwLTEuMyAwLTIuOS0xLjgtMi45cy0yLjEgMS40LTIuMSAyLjhWMjBIOS41eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
   </p>
-  <p>산업경영공학·도시공학(부) 기반의 통계적 데이터 분석과 AI 모델 활용을 기반으로한 서비스 개발 엔지니어입니다.</p>
+  <p>산업경영공학·도시공학(부) 기반의 통계적 데이터 분석과 AI 모델 활용을 통해 서비스를 만들고 운영합니다.</p>
 </div>
 
 ## 프로젝트
