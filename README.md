@@ -1,5 +1,5 @@
 <div align="center">
-  <h2>AI모델과 데이터분석을 활용해 서비스를 만들고 운영하는 엔지니어</h2>
+  <h2>데이터분석과 AI모델을 적용한 서비스를 만들고 운영하는 엔지니어</h2>
   <p>
   <a href="https://pie-havarti-ecc.notion.site/yoon-bin-cho-cv"><img src="https://img.shields.io/badge/Notion-Portfolio-black?logo=notion" alt="Notion"></a>
   <a href="mailto:ybch1oo5@gmail.com"><img src="https://img.shields.io/badge/Email-ybch1oo5@gmail.com-blue?logo=gmail" alt="Email"></a>
