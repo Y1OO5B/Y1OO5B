@@ -23,8 +23,3 @@
 
 - [Impacts of new public transportation stops on bike-sharing demand: A counterfactual analysis using SeoulBike data](https://www.sciencedirect.com/science/article/abs/pii/S0965856426002454), Transportation Research Part A 211 (2026) 105104
     - 3인 공저 중 제2저자로 참여했습니다.
-
-## 그 밖에
-
-- 분석 프로젝트와 활동 이력은 [Notion 포트폴리오](https://pie-havarti-ecc.notion.site/yoon-bin-cho-cv)에 있습니다.
-- 수업 실습과 공부 기록은 [Y1OO5B-Lrnng](https://github.com/Y1OO5B-Lrnng) 계정에 있습니다.
