@@ -21,5 +21,4 @@
 
 ## 논문
 
-- [Impacts of new public transportation stops on bike-sharing demand: A counterfactual analysis using SeoulBike data](https://www.sciencedirect.com/science/article/abs/pii/S0965856426002454), Transportation Research Part A 211 (2026) 105104
-    - 3인 공저 중 제2저자로 참여했습니다.
+- [Impacts of new public transportation stops on bike-sharing demand: A counterfactual analysis using SeoulBike data](https://www.sciencedirect.com/science/article/abs/pii/S0965856426002454), Transportation Research Part A 211 (2026) 105104 (3인 공저 중 제2저자)
