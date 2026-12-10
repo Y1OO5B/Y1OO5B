@@ -17,7 +17,7 @@
 | [IP-BOSS](https://github.com/Y1OO5B/ip-boss) | 선석 사용 신청부터 갑문 통과 승낙까지 종이와 이메일로 진행하던 절차를 지도 기반 결재 workflow로 옮긴 제안용 prototype | 인천항만공사 프로젝트형 인턴 과제, 설계 주도, 구현은 AI 페어 개발 | 2026.03 – 2026.08 |
 | [Wanna Know](https://github.com/Y1OO5B/wanna_know) | 매뉴얼 PDF를 근거로 컨베이어 장애 조치를 출처 쪽수와 함께 안내하는 Retrieval-Augmented Generation(RAG) chatbot | 6인 팀의 검색·dashboard 파트 | 2026.10 – 2026.11 |
 | [WhatHowMan-Bot](https://github.com/Y1OO5B/jeju_trip_chatbot) | 제주 공식 가이드북 4권을 근거로 영어권 방문객의 질문에 영어로 답변하는 RAG chatbot | 6인 팀의 기획과 평가 | 2026.10 |
-| [멀티모달 RAG](https://github.com/Y1OO5B/multimodal-rag-sql) | PDF의 텍스트, 표, 그림을 각각 요약문으로 색인해 검색하고 답변할 때는 원본을 멀티모달 Large Language Model(LLM)에 전달하는 pipeline | 개인 프로젝트 | 2026.11 |
+| [멀티모달 RAG](https://github.com/Y1OO5B/multimodal-rag-sql) | PDF의 text, 표, 그림을 각각 요약문으로 색인해 검색하고 답변할 때는 원본을 멀티모달 Large Language Model(LLM)에 전달하는 pipeline | 개인 프로젝트 | 2026.11 |
 | [Linux-Docker 스터디](https://github.com/Y1OO5B/linux-docker-study) | 6인 팀이 4주 9회차로 Linux와 Docker를 공부하며 글, 질문, 퀴즈를 Pull Request(PR)로 올려 공개하는 스터디 사이트 | 스터디장, 스터디 설계와 사이트 제작 | 2026.11 – 2026.12 |
 
 ## 논문
